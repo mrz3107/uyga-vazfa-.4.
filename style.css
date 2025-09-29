@@ -1,0 +1,58 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 150px);
+  gap: 20px;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  background: purple;
+  border-radius: 5px;
+  display: flex;
+  padding: 5px;
+}
+
+.item {
+  width: 30px;
+  height: 30px;
+  background: orange;
+  margin: 3px;
+  border-radius: 4px;
+}
+
+
+.top-left {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.column {
+  flex-direction: column;
+}
+
+.wrap {
+  flex-wrap: wrap;
+}
+
+.bottom-left {
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+.center {
+  justify-content: center;
+  align-items: center;
+}
+
+.bottom-right {
+  justify-content: flex-end;
+  align-items: flex-end;
+}
